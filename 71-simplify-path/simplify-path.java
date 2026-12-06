@@ -9,14 +9,17 @@ class Solution {
             if(part.equals(".")){
                 continue ;
             }
-            if(part.equals("..")){
-    if(!st.isEmpty()){
-        st.pop();
-    }
-}
-else{
-    st.push(part);
-}
+            if(part.equals("..") && !st.isEmpty()){
+                st.pop();
+
+            }
+            else if(part.equals("..") && st.isEmpty()){
+                continue;
+
+            }
+            else{
+                st.push(part);
+            }
         }
         if(st.isEmpty()){
             return "/";
