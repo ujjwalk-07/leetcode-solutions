@@ -7,16 +7,19 @@ class Solution {
             }
             else st.push(ch);
            
-    
-
-
 }
     
         StringBuilder ans = new StringBuilder();
-        for(char c : st) {
+         while(!st.isEmpty()){
+        ans.append(st.peek());
+        st.pop();
+        }
+        return ans.reverse().toString();
+       /* for(char c : st) {
     ans.append(c);
         }
-return ans.toString();
+return ans.toString();  */
+
         }
         }
 
